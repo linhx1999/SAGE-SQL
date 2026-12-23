@@ -1,0 +1,25 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.idea/
+.vscode/
+
+# Local weights, data and generated runs
+/models/
+/data/
+/datasets/
+/outputs/
+*.log
+
+# macOS
+.DS_Store
